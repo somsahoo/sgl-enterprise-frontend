@@ -12,8 +12,10 @@ export const Route = createFileRoute("/about")({
       { property: "og:title", content: "About SGL Enterprise" },
       { property: "og:description", content: "Odisha's trusted solar installer since 2017." },
       { property: "og:image", content: IMAGES.sgl7.url },
+      { property: "og:url", content: "https://sglenterprise.lovable.app/about" },
+      { property: "og:type", content: "website" },
     ],
-    links: [{ rel: "canonical", href: "/about" }],
+    links: [{ rel: "canonical", href: "https://sglenterprise.lovable.app/about" }],
   }),
   component: AboutPage,
 });
@@ -21,7 +23,7 @@ export const Route = createFileRoute("/about")({
 function AboutPage() {
   return (
     <>
-      <Section eyebrow="About Us" title="Solar power, engineered for Odisha" subtitle="SGL Enterprise Solar Solution is a Bhubaneswar-based renewable energy company providing solar power systems for homes, businesses, industries, institutions and agriculture across Odisha.">
+      <Section as="h1" eyebrow="About Us" title="About SGL Enterprise Solar Solution" subtitle="SGL Enterprise Solar Solution is a Bhubaneswar-based renewable energy company providing solar power systems for homes, businesses, industries, institutions and agriculture across Odisha.">
         <div className="grid items-center gap-10 lg:grid-cols-2">
           <img src={IMAGES.sgl1.url} alt="SGL installation team" className="aspect-[4/3] w-full rounded-2xl object-cover shadow-[var(--shadow-elegant)]" />
           <div>
