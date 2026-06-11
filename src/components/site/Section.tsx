@@ -7,6 +7,7 @@ export function Section({
   subtitle,
   children,
   variant = "default",
+  as = "h2",
 }: {
   id?: string;
   eyebrow?: string;
@@ -14,6 +15,7 @@ export function Section({
   subtitle?: string;
   children: ReactNode;
   variant?: "default" | "muted" | "navy";
+  as?: "h1" | "h2";
 }) {
   const bg =
     variant === "muted"
@@ -21,6 +23,7 @@ export function Section({
       : variant === "navy"
         ? "bg-navy text-navy-foreground"
         : "bg-background";
+  const Heading = as;
   return (
     <section id={id} className={`${bg} py-20 md:py-28`}>
       <div className="container-px mx-auto max-w-7xl">
@@ -31,7 +34,7 @@ export function Section({
                 {eyebrow}
               </span>
             )}
-            {title && <h2 className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">{title}</h2>}
+            {title && <Heading className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">{title}</Heading>}
             {subtitle && (
               <p className={`mt-4 text-base leading-relaxed md:text-lg ${variant === "navy" ? "text-navy-foreground/70" : "text-muted-foreground"}`}>
                 {subtitle}
