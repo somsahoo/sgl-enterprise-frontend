@@ -10,8 +10,34 @@ export const Route = createFileRoute("/contact")({
       { name: "description", content: "Get a free quote from SGL Enterprise. Call +91 89085 96892 or visit our office in Niladri Vihar, Chandrasekharpur, Bhubaneswar." },
       { property: "og:title", content: "Contact SGL Enterprise" },
       { property: "og:description", content: "Free site survey & solar quote in Odisha." },
+      { property: "og:url", content: "https://sglenterprise.lovable.app/contact" },
+      { property: "og:type", content: "website" },
     ],
-    links: [{ rel: "canonical", href: "/contact" }],
+    links: [{ rel: "canonical", href: "https://sglenterprise.lovable.app/contact" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "SGL Enterprise Solar Solution",
+          image: "https://sglenterprise.lovable.app/og-image.jpg",
+          telephone: "+91-89085-96892",
+          email: "info@sglsolarodisha.com",
+          url: "https://sglenterprise.lovable.app/",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "HIG-07, Prachi Enclave Road, Niladri Vihar, Chandrasekharpur",
+            addressLocality: "Bhubaneswar",
+            addressRegion: "Odisha",
+            postalCode: "751021",
+            addressCountry: "IN",
+          },
+          openingHours: "Mo-Sa 09:00-19:00",
+          areaServed: "Odisha, India",
+        }),
+      },
+    ],
   }),
   component: ContactPage,
 });
@@ -25,7 +51,7 @@ function ContactPage() {
   ];
   return (
     <>
-      <Section eyebrow="Contact" title="Let's power your project" subtitle="Tell us about your site and requirements — we'll respond within one business day with next steps.">
+      <Section as="h1" eyebrow="Contact" title="Contact SGL Enterprise Solar" subtitle="Tell us about your site and requirements — we'll respond within one business day with next steps.">
         <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
           <div className="space-y-4">
             {items.map((it) => (
