@@ -7,24 +7,24 @@ type Msg = { role: "bot" | "user"; text: string; ts: number };
 type KBItem = { keywords: string[]; answer: string };
 
 const KB: KBItem[] = [
-  { keywords: ["service", "services", "offer", "provide", "do you"], answer: "We provide complete solar energy solutions: rooftop solar, on-grid, off-grid & hybrid systems, solar water pumps, street lights, inverters, batteries, installation and AMC maintenance." },
-  { keywords: ["on-grid", "on grid", "ongrid", "grid tied", "net meter"], answer: "An on-grid system is connected to the electricity grid and helps cut your bills by feeding surplus solar power back to the DISCOM via net-metering." },
-  { keywords: ["off-grid", "off grid", "offgrid", "standalone"], answer: "An off-grid system works independently of the grid and stores energy in batteries — perfect for remote sites or areas with frequent power cuts." },
+  { keywords: ["service", "services", "offer", "provide", "products"], answer: "We provide complete solar energy solutions: rooftop solar, on-grid, off-grid & hybrid systems, solar water pumps, street lights, inverters, batteries, installation and AMC maintenance." },
+  { keywords: ["on-grid", "on grid", "ongrid", "grid", "grid tied", "net meter", "netmetering", "net-metering"], answer: "An on-grid system is connected to the electricity grid and helps cut your bills by feeding surplus solar power back to the DISCOM via net-metering. It's the most popular choice for homes and businesses with reliable grid supply." },
+  { keywords: ["off-grid", "off grid", "offgrid", "standalone", "remote"], answer: "An off-grid system works independently of the grid and stores energy in batteries — perfect for remote sites or areas with frequent power cuts." },
   { keywords: ["hybrid"], answer: "A hybrid system combines grid-tied savings with battery backup, giving you lower bills and uninterrupted power during outages." },
-  { keywords: ["rooftop", "roof", "home solar", "house"], answer: "Rooftop solar is our most popular offering for homes & businesses in Odisha. The right size depends on your monthly bill, roof area and load." },
+  { keywords: ["rooftop", "roof", "home solar", "house", "residential", "home"], answer: "Rooftop solar is our most popular offering for homes & businesses in Odisha. The right size depends on your monthly bill, roof area and load." },
   { keywords: ["pump", "irrigation", "farm", "agriculture", "kusum"], answer: "We install 1HP–10HP solar water pumps for irrigation and drinking water under the PM-KUSUM scheme." },
-  { keywords: ["street light", "streetlight"], answer: "We supply all-in-one LED solar street lights for villages, panchayats, campuses and highways." },
+  { keywords: ["street light", "streetlight", "street"], answer: "We supply all-in-one LED solar street lights for villages, panchayats, campuses and highways." },
   { keywords: ["inverter"], answer: "We are authorised dealers for ABB, Luminous, Microtek and UTL solar inverters." },
   { keywords: ["battery", "batteries"], answer: "We offer tubular and lithium-ion battery banks sized to your backup requirement." },
-  { keywords: ["last", "lifespan", "life", "warranty", "years"], answer: "Quality Tier-1 solar panels last 25+ years and carry a 25-year linear performance warranty." },
+  { keywords: ["lifespan", "warranty", "years", "durable"], answer: "Quality Tier-1 solar panels last 25+ years and carry a 25-year linear performance warranty." },
   { keywords: ["maintenance", "amc", "clean", "service"], answer: "Solar systems need minimal maintenance — mainly periodic panel cleaning and inverter checks. We offer AMC plans with quarterly visits and 24×7 support." },
-  { keywords: ["cloud", "rain", "weather", "monsoon", "night"], answer: "Solar panels still generate power on cloudy days, just at reduced efficiency. At night, on-grid systems draw from the grid; hybrid systems use stored battery power." },
+  { keywords: ["cloud", "cloudy", "rain", "rainy", "weather", "monsoon", "night"], answer: "Solar panels still generate power on cloudy days, just at reduced efficiency. At night, on-grid systems draw from the grid; hybrid systems use stored battery power." },
   { keywords: ["best", "recommend", "suitable", "which system", "right"], answer: "The ideal system depends on your electricity usage, roof space and budget. I'd recommend a free site survey for a personalised recommendation." },
   { keywords: ["subsidy", "scheme", "pm surya", "surya ghar", "government"], answer: "Under the PM Surya Ghar Yojana, residential rooftop installations are eligible for central subsidies up to ₹78,000. We handle the entire subsidy paperwork for you. Please verify current eligibility with official sources." },
   { keywords: ["location", "where", "address", "office", "bhubaneswar", "odisha"], answer: "We're based in Bhubaneswar and serve customers across Odisha — Cuttack, Puri, Khordha, Jajpur, Keonjhar, Mayurbhanj, Balasore, Ganjam and more." },
   { keywords: ["contact", "phone", "call", "whatsapp", "reach"], answer: "You can reach our team at +91 89085 96892 or use the Contact page to request a free site survey." },
   { keywords: ["process", "installation", "install", "steps", "how long"], answer: "Our 6-step process: Consultation → Site Survey → System Design → Quotation → Installation → AMC Support. A typical 3–5 kW rooftop install takes 2–4 working days." },
-  { keywords: ["save", "saving", "bill reduce", "reduction"], answer: "Most residential customers see 80–95% reduction in monthly electricity bills, with ROI in 4–6 years." },
+  { keywords: ["save", "saving", "savings", "bill reduce", "reduction", "roi", "payback"], answer: "Most residential customers see 80–95% reduction in monthly electricity bills, with ROI in 4–6 years." },
   { keywords: ["company", "about", "who are you", "sgl"], answer: "SGL Enterprise Solar Solution is a Bhubaneswar-based solar EPC company delivering turnkey rooftop, on-grid, off-grid, hybrid, agricultural and industrial solar projects across Odisha since 2017." },
 ];
 
