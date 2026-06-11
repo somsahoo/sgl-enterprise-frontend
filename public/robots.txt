@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sglenterprise.lovable.app/sitemap.xml

@@ -1,0 +1,13 @@
+# SGL Enterprise Solar Solution
+
+> Bhubaneswar-based solar energy company delivering rooftop, on-grid, off-grid, hybrid, agricultural and industrial solar installations across Odisha, India. Established 2017.
+
+## Pages
+
+- [Home](/): Overview of SGL Enterprise solar services in Odisha.
+- [About](/about): Company story, mission and leadership of SGL Enterprise.
+- [Services](/services): Rooftop, on-grid, off-grid, hybrid, solar pumps, street lights, inverters, batteries and AMC.
+- [Projects](/projects): Featured residential, commercial, industrial and agricultural solar installations.
+- [Why Us](/why-us): Reasons customers across Odisha choose SGL Enterprise.
+- [FAQ](/faq): Common questions on cost, subsidies, installation, maintenance and warranties.
+- [Contact](/contact): Office address, phone, email and free quote request form.
