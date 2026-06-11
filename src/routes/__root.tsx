@@ -85,6 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Premium solar installations for homes, businesses and farms across Odisha." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
+      { property: "og:site_name", content: "SGL Enterprise Solar Solution" },
     ],
     links: [
       {
@@ -94,6 +95,39 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800&display=swap" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          name: "SGL Enterprise Solar Solution",
+          url: "https://sglenterprise.lovable.app/",
+          telephone: "+91-89085-96892",
+          email: "info@sglsolarodisha.com",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "HIG-07, Prachi Enclave Road, Niladri Vihar, Chandrasekharpur",
+            addressLocality: "Bhubaneswar",
+            addressRegion: "Odisha",
+            postalCode: "751021",
+            addressCountry: "IN",
+          },
+          sameAs: [
+            "https://www.instagram.com/sgloperation",
+          ],
+        }),
+      },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          name: "SGL Enterprise Solar Solution",
+          url: "https://sglenterprise.lovable.app/",
+        }),
+      },
     ],
   }),
   shellComponent: RootShell,
