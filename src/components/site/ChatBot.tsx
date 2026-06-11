@@ -44,6 +44,39 @@ function billRecommendation(text: string): string | null {
   return "A bill of ₹" + n + "/month suggests a larger rooftop system (5 kW+). Let's schedule a free site survey so our engineers can design the right solution.";
 }
 
+function levenshtein(a: string, b: string): number {
+  if (a === b) return 0;
+  if (!a.length) return b.length;
+  if (!b.length) return a.length;
+  const prev = new Array(b.length + 1).fill(0).map((_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    let prevDiag = prev[0];
+    prev[0] = i;
+    for (let j = 1; j <= b.length; j++) {
+      const tmp = prev[j];
+      prev[j] = Math.min(
+        prev[j] + 1,
+        prev[j - 1] + 1,
+        prevDiag + (a[i - 1] === b[j - 1] ? 0 : 1),
+      );
+      prevDiag = tmp;
+    }
+  }
+  return prev[b.length];
+}
+
+function fuzzyTokenMatch(tokens: string[], keyword: string): boolean {
+  const kw = keyword.toLowerCase();
+  if (kw.includes(" ") || kw.includes("-")) return false;
+  if (kw.length < 3) return false;
+  const tol = kw.length <= 5 ? 1 : 2;
+  for (const t of tokens) {
+    if (Math.abs(t.length - kw.length) > tol) continue;
+    if (levenshtein(t, kw) <= tol) return true;
+  }
+  return false;
+}
+
 function answerFor(raw: string): string {
   const text = raw.toLowerCase().trim();
   if (!text) return "I'd be happy to help. Could you please share more about your solar requirement?";
@@ -59,16 +92,21 @@ function answerFor(raw: string): string {
     return "We'd be happy to assist! Please contact our team at +91 89085 96892 or request a free site survey from the Contact page for a customised quotation.";
   }
 
+  const tokens = text.split(/[^a-z0-9]+/).filter((t) => t.length >= 2);
   let best: { score: number; ans: string } | null = null;
   for (const item of KB) {
-    const score = item.keywords.reduce((s, k) => s + (text.includes(k) ? k.length : 0), 0);
+    let score = 0;
+    for (const k of item.keywords) {
+      if (text.includes(k)) score += k.length * 2;
+      else if (fuzzyTokenMatch(tokens, k)) score += k.length;
+    }
     if (score > 0 && (!best || score > best.score)) best = { score, ans: item.answer };
   }
   if (best) return best.ans;
 
   if (bill) return bill;
 
-  return "I'd be happy to help. Could you please share a little more detail about your solar requirement so I can guide you better?";
+  return "I'd be happy to help. Could you share a bit more about what you're looking for? You can ask me about rooftop, on-grid, off-grid or hybrid systems, solar pumps, subsidy, pricing, installation or AMC.";
 }
 
 function quickActionPrompt(label: string): string {
