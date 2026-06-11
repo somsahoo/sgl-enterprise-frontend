@@ -11,6 +11,7 @@ import { CtaBanner } from "@/components/site/CtaBanner";
 import { LeadForm } from "@/components/site/LeadForm";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
+import { IMAGES } from "@/components/site/data";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -19,7 +20,11 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Trusted solar panel installer in Bhubaneswar. Rooftop, on-grid, off-grid, hybrid, agricultural and industrial solar solutions across Odisha." },
       { property: "og:title", content: "SGL Enterprise — Solar Solutions in Odisha" },
       { property: "og:description", content: "Rooftop & commercial solar installations across Odisha. Free site survey." },
+      { property: "og:url", content: "https://sglenterprise.lovable.app/" },
+      { property: "og:type", content: "website" },
+      { property: "og:image", content: IMAGES.sgl6.url },
     ],
+    links: [{ rel: "canonical", href: "https://sglenterprise.lovable.app/" }],
   }),
   component: Index,
 });
