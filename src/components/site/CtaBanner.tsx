@@ -11,7 +11,10 @@ export function CtaBanner() {
             Get a free site survey and a transparent quote for your home, business or farm.
           </p>
         </div>
-        <Link to="/contact" className="inline-flex items-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-navy-foreground transition hover:bg-navy/90">
+        <Link
+          to="/contact"
+          className="inline-flex items-center gap-2 rounded-full bg-navy px-6 py-3 text-sm font-semibold text-navy-foreground transition hover:bg-navy/90"
+        >
           Request Free Quote <ArrowRight className="h-4 w-4" />
         </Link>
       </div>

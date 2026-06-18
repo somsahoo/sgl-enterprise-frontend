@@ -34,9 +34,13 @@ export function Section({
                 {eyebrow}
               </span>
             )}
-            {title && <Heading className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">{title}</Heading>}
+            {title && (
+              <Heading className="mt-4 text-3xl font-bold sm:text-4xl md:text-5xl">{title}</Heading>
+            )}
             {subtitle && (
-              <p className={`mt-4 text-base leading-relaxed md:text-lg ${variant === "navy" ? "text-navy-foreground/70" : "text-muted-foreground"}`}>
+              <p
+                className={`mt-4 text-base leading-relaxed md:text-lg ${variant === "navy" ? "text-navy-foreground/70" : "text-muted-foreground"}`}
+              >
                 {subtitle}
               </p>
             )}

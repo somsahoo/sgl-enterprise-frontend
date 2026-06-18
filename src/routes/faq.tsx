@@ -8,7 +8,11 @@ export const Route = createFileRoute("/faq")({
   head: () => ({
     meta: [
       { title: "Solar FAQs — SGL Enterprise Odisha" },
-      { name: "description", content: "Answers to the most common questions about rooftop solar, subsidies, costs, maintenance and installation timelines in Odisha." },
+      {
+        name: "description",
+        content:
+          "Answers to the most common questions about rooftop solar, subsidies, costs, maintenance and installation timelines in Odisha.",
+      },
       { property: "og:title", content: "Solar FAQs — SGL Enterprise" },
       { property: "og:description", content: "Common solar questions answered." },
       { property: "og:url", content: "https://sglenterprise.lovable.app/faq" },
@@ -32,7 +36,12 @@ export const Route = createFileRoute("/faq")({
   }),
   component: () => (
     <>
-      <Section as="h1" eyebrow="FAQ" title="Solar FAQs for Odisha" subtitle="Everything you need to know about going solar in Odisha.">
+      <Section
+        as="h1"
+        eyebrow="FAQ"
+        title="Solar FAQs for Odisha"
+        subtitle="Everything you need to know about going solar in Odisha."
+      >
         <FaqList />
       </Section>
       <CtaBanner />

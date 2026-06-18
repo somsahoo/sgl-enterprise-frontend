@@ -12,4 +12,6 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Enable Nitro server builds for hosting outside the Lovable sandbox (e.g. Vercel, Netlify, etc.)
+  nitro: true,
 });

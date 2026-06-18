@@ -17,9 +17,16 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "SGL Enterprise — Solar Installation Company in Bhubaneswar, Odisha" },
-      { name: "description", content: "Trusted solar panel installer in Bhubaneswar. Rooftop, on-grid, off-grid, hybrid, agricultural and industrial solar solutions across Odisha." },
+      {
+        name: "description",
+        content:
+          "Trusted solar panel installer in Bhubaneswar. Rooftop, on-grid, off-grid, hybrid, agricultural and industrial solar solutions across Odisha.",
+      },
       { property: "og:title", content: "SGL Enterprise — Solar Solutions in Odisha" },
-      { property: "og:description", content: "Rooftop & commercial solar installations across Odisha. Free site survey." },
+      {
+        property: "og:description",
+        content: "Rooftop & commercial solar installations across Odisha. Free site survey.",
+      },
       { property: "og:url", content: "https://sglenterprise.lovable.app/" },
       { property: "og:type", content: "website" },
       { property: "og:image", content: IMAGES.sgl6.url },
@@ -41,7 +48,10 @@ function Index() {
       >
         <ServicesGrid limit={8} />
         <div className="mt-10 text-center">
-          <Link to="/services" className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-primary">
+          <Link
+            to="/services"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-primary"
+          >
             View all services <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -72,23 +82,39 @@ function Index() {
       >
         <ProjectsGrid limit={6} />
         <div className="mt-10 text-center">
-          <Link to="/projects" className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-primary">
+          <Link
+            to="/projects"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-primary"
+          >
             See all projects <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </Section>
 
-      <Section variant="muted" eyebrow="Our Process" title="How we deliver your solar project" subtitle="A simple, transparent six-step process designed around your time and goals.">
+      <Section
+        variant="muted"
+        eyebrow="Our Process"
+        title="How we deliver your solar project"
+        subtitle="A simple, transparent six-step process designed around your time and goals."
+      >
         <Process />
       </Section>
 
-      <Section eyebrow="FAQs" title="Frequently asked questions" subtitle="Quick answers to the most common questions we hear from new solar customers in Odisha.">
+      <Section
+        eyebrow="FAQs"
+        title="Frequently asked questions"
+        subtitle="Quick answers to the most common questions we hear from new solar customers in Odisha."
+      >
         <FaqList />
       </Section>
 
       <CtaBanner />
 
-      <Section eyebrow="Contact" title="Request your free solar quote" subtitle="Fill in a few details and our team will get back to you within one business day.">
+      <Section
+        eyebrow="Contact"
+        title="Request your free solar quote"
+        subtitle="Fill in a few details and our team will get back to you within one business day."
+      >
         <div className="mx-auto max-w-2xl">
           <LeadForm />
         </div>

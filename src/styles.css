@@ -82,7 +82,7 @@
   --muted: oklch(0.97 0.005 250);
   --muted-foreground: oklch(0.46 0.02 260);
   /* Green #00C853 */
-  --accent: oklch(0.72 0.20 145);
+  --accent: oklch(0.72 0.2 145);
   --accent-foreground: oklch(0.18 0.04 260);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
@@ -91,7 +91,11 @@
   --ring: oklch(0.83 0.17 85);
   --navy: oklch(0.21 0.04 260);
   --navy-foreground: oklch(0.98 0 0);
-  --gradient-hero: linear-gradient(135deg, oklch(0.21 0.04 260 / 0.92), oklch(0.21 0.04 260 / 0.65));
+  --gradient-hero: linear-gradient(
+    135deg,
+    oklch(0.21 0.04 260 / 0.92),
+    oklch(0.21 0.04 260 / 0.65)
+  );
   --gradient-solar: linear-gradient(135deg, oklch(0.83 0.17 85), oklch(0.78 0.18 65));
   --shadow-elegant: 0 20px 50px -20px oklch(0.21 0.04 260 / 0.25);
   --shadow-glow: 0 0 60px oklch(0.83 0.17 85 / 0.35);
@@ -155,7 +159,10 @@
     color: var(--color-foreground);
     font-family: var(--font-sans);
   }
-  h1, h2, h3, h4 {
+  h1,
+  h2,
+  h3,
+  h4 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
   }
@@ -163,6 +170,15 @@
 
 @utility container-px {
   padding-inline: 1.25rem;
-  @media (min-width: 768px) { padding-inline: 2rem; }
-  @media (min-width: 1280px) { padding-inline: 4rem; }
+  @media (min-width: 768px) {
+    padding-inline: 2rem;
+  }
+  @media (min-width: 1280px) {
+    padding-inline: 4rem;
+  }
+}
+
+/* Hide Lovable badge */
+#lovable-badge {
+  display: none !important;
 }

@@ -14,7 +14,11 @@ export function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-navy text-navy-foreground">
       <div className="absolute inset-0 -z-10">
-        <img src={IMAGES.sgl6.url} alt="Solar installation" className="h-full w-full object-cover opacity-40" />
+        <img
+          src={IMAGES.sgl6.url}
+          alt="Solar installation"
+          className="h-full w-full object-cover opacity-40"
+        />
         <div className="absolute inset-0" style={{ background: "var(--gradient-hero)" }} />
       </div>
 
@@ -26,7 +30,8 @@ export function Hero() {
             transition={{ duration: 0.5 }}
             className="inline-flex items-center gap-2 rounded-full border border-primary/40 bg-primary/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-primary"
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-primary" /> Estd. 2017 · Bhubaneswar, Odisha
+            <span className="h-1.5 w-1.5 rounded-full bg-primary" /> Estd. 2017 · Bhubaneswar,
+            Odisha
           </motion.span>
 
           <motion.h1
@@ -36,7 +41,9 @@ export function Hero() {
             className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl md:text-6xl lg:text-[64px]"
           >
             Powering Odisha with{" "}
-            <span className="bg-gradient-to-r from-primary to-yellow-300 bg-clip-text text-transparent">Smart Solar</span>{" "}
+            <span className="bg-gradient-to-r from-primary to-yellow-300 bg-clip-text text-transparent">
+              Smart Solar
+            </span>{" "}
             Energy Solutions
           </motion.h1>
 
@@ -46,7 +53,8 @@ export function Hero() {
             transition={{ delay: 0.25, duration: 0.7 }}
             className="mt-6 max-w-xl text-base leading-relaxed text-navy-foreground/75 md:text-lg"
           >
-            Residential, commercial, industrial and agricultural solar installations across Odisha — engineered, installed and serviced end-to-end by SGL Enterprise.
+            Residential, commercial, industrial and agricultural solar installations across Odisha —
+            engineered, installed and serviced end-to-end by SGL Enterprise.
           </motion.p>
 
           <motion.div
@@ -55,10 +63,16 @@ export function Hero() {
             transition={{ delay: 0.4, duration: 0.6 }}
             className="mt-8 flex flex-wrap gap-3"
           >
-            <Link to="/contact" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-glow)] transition hover:brightness-95">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-[var(--shadow-glow)] transition hover:brightness-95"
+            >
               Get Free Consultation <ArrowRight className="h-4 w-4" />
             </Link>
-            <Link to="/contact" className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/5 px-6 py-3 text-sm font-semibold text-navy-foreground backdrop-blur transition hover:bg-white/10">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/5 px-6 py-3 text-sm font-semibold text-navy-foreground backdrop-blur transition hover:bg-white/10"
+            >
               Request Site Survey
             </Link>
           </motion.div>
@@ -86,8 +100,16 @@ export function Hero() {
         >
           <div className="absolute -inset-6 rounded-3xl bg-primary/20 blur-3xl" />
           <div className="relative grid grid-cols-2 gap-4">
-            <img src={IMAGES.sgl1.url} alt="Solar water heater install" className="aspect-[4/5] w-full rounded-2xl object-cover ring-1 ring-white/15" />
-            <img src={IMAGES.sgl5.url} alt="Solar agriculture pump" className="mt-10 aspect-[4/5] w-full rounded-2xl object-cover ring-1 ring-white/15" />
+            <img
+              src={IMAGES.sgl1.url}
+              alt="Solar water heater install"
+              className="aspect-[4/5] w-full rounded-2xl object-cover ring-1 ring-white/15"
+            />
+            <img
+              src={IMAGES.sgl5.url}
+              alt="Solar agriculture pump"
+              className="mt-10 aspect-[4/5] w-full rounded-2xl object-cover ring-1 ring-white/15"
+            />
           </div>
         </motion.div>
       </div>
